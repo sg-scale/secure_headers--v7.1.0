@@ -15,7 +15,7 @@ jobs:
     steps:
     - uses: actions/checkout@v4
     - name: Set up Ruby ${{ matrix.ruby }}
-      uses: ruby/setup-ruby@401c19e14f474b54450cd3905bb8b86e2c8509cf #v1.190.0 tag
+      uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7 #v1.190.0 tag
       with:
         ruby-version: ${{ matrix.ruby }}
         bundler-cache: true
